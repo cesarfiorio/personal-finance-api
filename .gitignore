@@ -1,0 +1,22 @@
+# --- Python Geral ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Ambientes Virtuais (Mesmo usando Poetry, é bom prevenir) ---
+.venv/
+venv/
+env/
+
+# --- Poetry (Opcional, caso gere builds) ---
+dist/
+*.egg-info/
+
+# --- Banco de Dados (Jamais suba isso) ---
+*.db
+*.sqlite3
+
+# --- IDEs e Logs ---
+.vscode/
+.idea/
+*.log

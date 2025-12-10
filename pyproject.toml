@@ -1,0 +1,25 @@
+[project]
+name = "personal-finance-manager-api"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Cesar Fiorio",email = "cesar.abj@outlook.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi (>=0.122.0,<0.123.0)",
+    "uvicorn (>=0.38.0,<0.39.0)",
+    "sqlalchemy (>=2.0.44,<3.0.0)",
+    "psycopg2-binary (>=2.9.11,<3.0.0)",
+    "asyncpg (>=0.31.0,<0.32.0)",
+    "pydantic[email] (>=2.12.5,<3.0.0)",
+    "requests (>=2.32.5,<3.0.0)",
+    "pandas (>=2.3.3,<3.0.0)",
+    "aiosqlite (>=0.21.0,<0.22.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
